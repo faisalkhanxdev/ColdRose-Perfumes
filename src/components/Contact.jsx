@@ -12,13 +12,13 @@ const Contact = () => {
       </p>
 
       {/* Input Field */}
-      <div className="max-w-xl mx-auto flex flex-col sm:flex-row items-center border border-gray-300 rounded-md overflow-hidden shadow-sm bg-white">
+      <div className="max-w-xl mx-auto flex flex-col sm:flex-row items-stretch border border-gray-300 rounded-md overflow-hidden shadow-sm bg-white">
         <input
           type="email"
           placeholder="Write your email address here..."
-          className="flex-1 p-3 outline-none text-sm text-gray-700"
+          className="flex-1 w-full p-3 outline-none text-sm text-gray-700 border-none"
         />
-        <button className="bg-rose-600 cursor-pointer text-white px-6 py-3 text-sm font-medium hover:bg-rose-700 transition-all w-full sm:w-auto">
+        <button className="bg-rose-600 cursor-pointer text-white px-6 py-3 text-sm font-medium hover:bg-rose-700 transition-all sm:w-auto w-full">
           SUBSCRIBE
         </button>
       </div>
